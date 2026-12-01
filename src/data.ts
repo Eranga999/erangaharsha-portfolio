@@ -94,7 +94,7 @@ export const projects = [
     "Student record management with CRUD operations and backend API features.",
     "JavaScript · Java · API",
     "portfolio11.webp",
-    repo,
+    "https://github.com/Eranga999?tab=repositories",
   ],
   [
     "My Portfolio Website",
