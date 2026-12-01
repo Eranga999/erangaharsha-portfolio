@@ -1,5 +1,4 @@
-const repo = "https://github.com/Eranga999?tab=repositories",
-  base = "assets/";
+const base = "assets/";
 export const projects = [
   [
     "Flutter POS System",
@@ -7,7 +6,7 @@ export const projects = [
     "A mobile point-of-sale application for product management, billing, checkout, and sales reporting.",
     "Flutter · Dart",
     "portfolio7-optimized.webp",
-    repo,
+    "https://github.com/Eranga999/Flutter_pos",
   ],
   [
     "Easy Fix Platform",
@@ -15,7 +14,7 @@ export const projects = [
     "A home appliance repair platform connecting customers, technicians, and administrators.",
     "React · Node.js · Express · MongoDB",
     "portfolio6-optimized.webp",
-    repo,
+    "https://github.com/Eranga999/ITPM",
   ],
   [
     "Cook Mate — Recipes",
@@ -23,7 +22,7 @@ export const projects = [
     "A recipe-sharing platform with profiles, content feeds, likes, comments, and authentication.",
     "React · Vite · Spring Boot · MongoDB",
     "portfolio9-optimized.webp",
-    repo,
+    "https://github.com/Eranga999/PAF-web",
   ],
   [
     "Task Mind — To Do App",
@@ -31,7 +30,7 @@ export const projects = [
     "An Android task manager with priority tags, due dates, and reminder notifications.",
     "Kotlin · Android Studio",
     "portfolio11.webp",
-    repo,
+    "https://github.com/Eranga999/mobile-application-todo_list-app",
   ],
   [
     "Packaging System",
@@ -71,7 +70,7 @@ export const projects = [
     "Workout plans, meal tracking, and user-friendly fitness guidance.",
     "PHP · MySQL · HTML5",
     "portfolio11.webp",
-    repo,
+    "https://github.com/Eranga999/First-year-second-semester-online-fitness-trainner-",
   ],
   [
     "Fashion Shopping App",
@@ -79,7 +78,15 @@ export const projects = [
     "A mobile shopping experience with product browsing, cart flow, and checkout.",
     "Kotlin · Firebase",
     "portfolio10-optimized.webp",
-    repo,
+    "https://github.com/Eranga999/menonlinefashionshop",
+  ],
+  [
+    "Heritage AR",
+    "Mobile",
+    "An augmented reality mobile app exploring cultural heritage through interactive experiences.",
+    "Mobile · Augmented Reality",
+    "portfolio12.webp",
+    "https://github.com/Eranga999/R26-IT-122",
   ],
   [
     "Student Enrollment System",

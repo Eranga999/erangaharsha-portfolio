@@ -593,7 +593,7 @@ function Work() {
               ?.scrollIntoView({ behavior: "smooth" });
         }}
       >
-        {expanded ? "Show selected projects ↑" : "View all 12 projects ↓"}
+        {expanded ? "Show selected projects ↑" : `View all ${projects.length} projects ↓`}
       </button>
     </section>
   );
