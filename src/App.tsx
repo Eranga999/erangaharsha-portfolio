@@ -39,7 +39,7 @@ function Hero() {
           </a>
           <a
             className="textlink"
-            href="https://eranga999.github.io/My-portfolio/images/ERANGA-HARSHA_FullStack_Developer.pdf"
+            href="assets/Eranga-Harsha-Full-Stack-Engineer-CV.pdf"
             target="_blank"
             rel="noopener"
           >
